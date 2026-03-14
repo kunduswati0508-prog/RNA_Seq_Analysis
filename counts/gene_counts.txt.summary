@@ -1,0 +1,15 @@
+Status	bam/conA_rep1.sorted.bam	bam/conA_rep2.sorted.bam	bam/conB_rep1.sorted.bam	bam/conB_rep2.sorted.bam
+Assigned	671120	754087	584364	831477
+Unassigned_Unmapped	84584	101797	79527	114442
+Unassigned_Read_Type	0	0	0	0
+Unassigned_Singleton	0	0	0	0
+Unassigned_MappingQuality	0	0	0	0
+Unassigned_Chimera	0	0	0	0
+Unassigned_FragmentLength	0	0	0	0
+Unassigned_Duplicate	0	0	0	0
+Unassigned_MultiMapping	0	0	0	0
+Unassigned_Secondary	0	0	0	0
+Unassigned_NonSplit	0	0	0	0
+Unassigned_NoFeatures	42075	42074	34488	51799
+Unassigned_Overlapping_Length	0	0	0	0
+Unassigned_Ambiguity	2221	2042	1621	2282

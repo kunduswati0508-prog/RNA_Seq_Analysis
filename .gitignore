@@ -1,0 +1,33 @@
+# Raw sequencing data
+raw/*.fq
+raw/*.fastq
+raw/*.fq.gz
+raw/*.fastq.gz
+
+# Alignment files
+bam/*.bam
+bam/*.bai
+
+# Genome index files
+index/*.array
+index/*.tab
+index/*.reads
+index/*.files
+index/*.log
+
+# QC temporary files
+qc/*.zip
+
+# Large intermediate results
+*.sam
+*.bam
+*.bai
+
+# R session files
+.Rhistory
+.RData
+.Rproj.user
+
+# Temporary files
+*.tmp
+*.log
